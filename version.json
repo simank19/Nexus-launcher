@@ -1,6 +1,6 @@
 {
-  "numero": 40,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.40.apk",
-  "sha256": "588204d2e2cc1805620d2c6e70fba6cf8304c6d9130df7e7b25978906b3cad61",
-  "notas": "Nombre y logo nuevos, intro con luces de soldadura y sonido más fuerte."
+  "numero": 41,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.41.apk",
+  "sha256": "8e575014e92b771ed5fecaf3650eed3b3b8109e8b8ffb6005acc0e5ba5f2d966",
+  "notas": "Icono nuevo, los logos salen bien desde la primera intro y los juegos quedan con copia de respaldo."
 }
