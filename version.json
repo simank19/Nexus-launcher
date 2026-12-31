@@ -1,6 +1,6 @@
 {
-  "numero": 42,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.42.apk",
-  "sha256": "247380514c45efe404cffdcd58a774e420b8d6dd38243e34b8b25c3402e37f45",
-  "notas": "Carpetas por consola para juegos y BIOS, descargas con su nombre, lectura de carpetas que ya tenga, copia de la biblioteca y las partidas, búsqueda de BIOS en el celular y firmware oficial de PS3 y PS Vita."
+  "numero": 43,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.43.apk",
+  "sha256": "1778ed876aa43fea69513e5ac30cb7aefcf4c7972f5f0cd9937cd9cb7930f0dc",
+  "notas": "44 consolas y computadores nuevos: 3DO, Neo Geo CD, PC Engine CD, MSX, MS-DOS, Naomi, Vectrex, Doom y más. Sus motores se bajan solos la primera vez. Sección Windows para abrir juegos con Winlator, GameHub y GameNative."
 }
