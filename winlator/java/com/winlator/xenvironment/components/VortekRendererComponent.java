@@ -154,16 +154,19 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
     @Override
     public boolean handleRequest(ConnectedClient client) throws IOException {
         XInputStream inputStream = client.getInputStream();
-        if (inputStream.available() < 8) return false;
+        if (inputStream == null || inputStream.available() < 8) return false;
         int requestCode = inputStream.readInt();
         int requestLength = inputStream.readInt();
 
         if (requestCode == REQUEST_CODE_CREATE_CONTEXT) {
             long contextPtr = createVkContext(client.fd, options);
-            if (contextPtr > 0) {
+            if (contextPtr != 0) { // Nexus: Android marca las direcciones y pueden verse negativas
                 client.setTag(contextPtr);
             }
-            else connector.killConnection(client);
+            else {
+                connector.killConnection(client);
+                return false;
+            }
         }
         else if (requestCode > Short.MAX_VALUE && (requestCode >> 16) == REQUEST_CODE_SEND_EXTRA_DATA) {
             int requestId = requestCode & 0xffff;

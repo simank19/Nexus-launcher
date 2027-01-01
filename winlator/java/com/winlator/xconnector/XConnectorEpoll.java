@@ -70,14 +70,15 @@ public class XConnectorEpoll {
     @Keep
     private void handleExistingConnection(Object tag) {
         ConnectedClient client = (ConnectedClient)tag;
+        if (client == null) return; // Nexus: la conexión ya se había cerrado
         XInputStream inputStream = client.getInputStream();
 
         try {
             if (inputStream != null) {
                 if (inputStream.readMoreData(canReceiveAncillaryMessages) > 0) {
                     int activePosition = 0;
-                    while (requestHandler.handleRequest(client)) activePosition = inputStream.getActivePosition();
-                    inputStream.setActivePosition(activePosition);
+                    while (client.getInputStream() != null && requestHandler.handleRequest(client)) activePosition = inputStream.getActivePosition();
+                    if (client.getInputStream() != null) inputStream.setActivePosition(activePosition);
                 }
                 else killConnection(client);
             }

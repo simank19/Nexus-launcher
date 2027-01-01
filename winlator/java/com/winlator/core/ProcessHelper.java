@@ -69,6 +69,7 @@ public abstract class ProcessHelper {
 
     public static int exec(String command, EnvVars envVars, File workingDir, Callback<Integer> terminationCallback) {
         int pid = -1;
+        final File bitacora = envVars != null && envVars.has("NEXUS_REGISTRO") ? new File(envVars.get("NEXUS_REGISTRO")) : null;
         try {
             ProcessBuilder processBuilder = (new ProcessBuilder(splitCommand(command))).directory(workingDir);
             // Nexus: lo que diga el sistema de Windows queda en un archivo, para saber qué pasó si un juego se cierra.
@@ -88,10 +89,24 @@ public abstract class ProcessHelper {
                 createDebugThread(process.getErrorStream());
             }
 
-            if (terminationCallback != null) createWaitForThread(process, terminationCallback);
+            final long inicio = System.currentTimeMillis();
+            if (terminationCallback != null) createWaitForThread(process, (status) -> {
+                anotar(bitacora, "[Nexus] Windows terminó con código "+status+" a los "+((System.currentTimeMillis() - inicio) / 1000)+" s");
+                terminationCallback.call(status);
+            });
         }
-        catch (Exception e) {}
+        catch (Exception e) {
+            // Nexus: si ni siquiera arrancó, se anota y se vuelve, en lugar de quedarse cargando.
+            anotar(bitacora, "[Nexus] No arrancó: "+e);
+            if (terminationCallback != null) terminationCallback.call(-1);
+        }
         return pid;
+    }
+
+    private static void anotar(File f, String t) {
+        if (f == null) return;
+        try (java.io.FileWriter w = new java.io.FileWriter(f, true)) { w.write("\n"+t+"\n"); }
+        catch (IOException e) {}
     }
 
     private static void createDebugThread(final InputStream inputStream) {

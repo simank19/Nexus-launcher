@@ -9,6 +9,7 @@
 #include <spawn.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/mman.h>
 #include <sys/syscall.h>
 #include <sys/wait.h>
 #include <unistd.h>
@@ -86,3 +87,32 @@ int posix_spawnp(pid_t *p, const char *r, const posix_spawn_file_actions_t *f, c
     }
     return engendrar("posix_spawnp", p, r, f, t, v, e);
 }
+
+// Android no deja volver ejecutable un archivo que ya se modificó en memoria (execmod) ni nada de la tarjeta.
+// Box64 traduce el código de Windows y nunca lo ejecuta directamente: le basta con poder leerlo.
+#ifdef SIMULAR // solo en pruebas: niega lo mismo que SELinux en un celular, con archivos de Windows
+#include <stdio.h>
+static int pedir(void *d, size_t n, int p) {
+    if (p & PROT_EXEC) {
+        FILE *f = fopen("/proc/self/maps", "re"); char l[1024]; unsigned long a, b;
+        while (f && fgets(l, sizeof l, f)) if (sscanf(l, "%lx-%lx", &a, &b) == 2 && a < (unsigned long) d + n && b > (unsigned long) d && (strstr(l, "-windows/") || strstr(l, "drive_c"))) { fclose(f); errno = EACCES; return -1; }
+        if (f) fclose(f);
+    }
+    return syscall(SYS_mprotect, d, n, p);
+}
+#else
+#define pedir(d, n, p) syscall(SYS_mprotect, d, n, p)
+#endif
+int mprotect(void *d, size_t n, int p) {
+    int r = pedir(d, n, p);
+#ifndef SIN_ARREGLO
+    if (r && (p & PROT_EXEC) && (errno == EACCES || errno == EPERM)) r = syscall(SYS_mprotect, d, n, (p & ~PROT_EXEC) | PROT_READ);
+#endif
+    return r;
+}
+void *mmap(void *d, size_t n, int p, int m, int f, off_t o) {
+    void *r = (void *) syscall(SYS_mmap, d, n, p, m, f, o);
+    if (r == MAP_FAILED && (p & PROT_EXEC) && f >= 0 && (errno == EACCES || errno == EPERM)) r = (void *) syscall(SYS_mmap, d, n, (p & ~PROT_EXEC) | PROT_READ, m, f, o);
+    return r;
+}
+void *mmap64(void *d, size_t n, int p, int m, int f, off_t o) { return mmap(d, n, p, m, f, o); }

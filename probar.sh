@@ -23,10 +23,14 @@ fin(){ pkill -9 -f libcargador; pkill -9 -f 'rootfs/|\.exe'; sleep 1; }
 corre(){ local s=$1 t=$2; shift 2; env -i "${E[@]}" /usr/bin/timeout -k 5 $t /tmp/nativas/libcargador.so --preload /tmp/nativas/libpuente.so $R/usr/local/bin/box64 "$@" > salida/$s.txt 2>&1 < /dev/null; echo "== $s salida $?"; grep -v "Using \|Counted\|argv" salida/$s.txt | tail -25 | cut -c1-260; }
 find $R -type f -exec chmod a+x {} +; chmod a-x $R/usr/local/bin/box64; ls -l $R/usr/local/bin/box64   # el único programa ARM no se puede ejecutar directo, como en Android
 corre version 30 wine --version; fin
-file $R/usr/local/bin/winpreexec; strings -n 6 $R/usr/local/bin/winpreexec | head -20
-original(){ local s=$1 t=$2; shift 2; env -i "${E[@]:3}" /usr/bin/timeout -k 5 $t $R/usr/local/bin/box64 "$@" > salida/$s.txt 2>&1 < /dev/null; echo "== $s salida $?"; grep -v "Using \|Counted\|argv\|BOX64" salida/$s.txt | tail -12 | cut -c1-260; }
-date; ( corre juego 200 wine explorer /desktop=shell,1280x720 winemine.exe ) & for t in 1 2 3; do sleep 60; DISPLAY=:77 timeout 20 import -window root salida/pantalla-$t.png; done; ps aux | grep "[c]argador" | cut -c1-150 | tee salida/procesos.txt; fin
-date; time corre cmd 100 wine cmd /c "echo HOLA DESDE WINDOWS & ver"; fin
-chmod a+x $R/usr/local/bin/box64; date; time original cmd-original 100 wine cmd /c "echo HOLA DESDE WINDOWS & ver"; fin
-( original juego-original 70 wine explorer /desktop=shell,1280x720 winemine.exe ) & sleep 60; DISPLAY=:77 timeout 20 import -window root salida/pantalla-original.png; fin; pkill -9 Xvfb
-true
+# Como en el celular: los archivos de Windows no se pueden volver ejecutables (allá lo impide SELinux, aquí un montaje noexec)
+objdump -T $R/usr/local/bin/box64 | grep -E ' (mprotect|mmap|mmap64|syscall)$'
+mkdir -p "$R/juegos/Juego de Prueba"; cp $R/opt/wine/lib/wine/i386-windows/winemine.exe "$R/juegos/Juego de Prueba/setup.exe"
+for d in opt/wine/lib/wine/x86_64-windows opt/wine/lib/wine/i386-windows home/xuser-1/.wine/drive_c juegos; do sudo mount --bind $R/$d $R/$d && sudo mount -o remount,bind,noexec $R/$d; done; mount | grep noexec | grep rootfs
+ln -sfn $R/juegos $R/home/xuser-1/.wine/dosdevices/d:
+cp /tmp/nativas/libpuente.so /tmp/nuevo.so; cp windows/nativas/arm64-v8a/libpuente.so /tmp/nativas/libpuente.so
+time corre antes-cmd 60 wine cmd /c "echo HOLA DESDE WINDOWS & ver"; fin
+cp /tmp/nuevo.so /tmp/nativas/libpuente.so
+time corre ahora-cmd 100 wine cmd /c "echo HOLA DESDE WINDOWS & ver"; fin
+( corre ahora-setup 100 wine explorer /desktop=shell,1280x720 "D:\\Juego de Prueba\\setup.exe" ) & for t in 1 2; do sleep 40; DISPLAY=:77 timeout 20 import -window root salida/setup-$t.png; done; ps aux | grep "[s]etup.exe" | cut -c1-200; wait %2 2>/dev/null; fin
+pkill -9 Xvfb; true
