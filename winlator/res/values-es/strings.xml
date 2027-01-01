@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="starting_up">Abriendo Windows…</string>
+    <string name="updating_system_files">Actualizando el sistema…</string>
+    <string name="loading">Cargando…</string>
+    <string name="keyboard">Teclado</string>
+    <string name="input_controls">Controles</string>
+    <string name="toggle_fullscreen">Pantalla completa</string>
+    <string name="task_manager">Administrador de tareas</string>
+    <string name="active_windows">Ventanas abiertas</string>
+    <string name="magnifier">Lupa</string>
+    <string name="screen_effect">Efectos de pantalla</string>
+    <string name="pip_mode">Ventana flotante</string>
+    <string name="logs">Registro</string>
+    <string name="touchpad_help">Ayuda del panel táctil</string>
+    <string name="exit">Salir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">Aceptar</string>
+    <string name="disabled">Desactivado</string>
+    <string name="profile">Perfil</string>
+    <string name="settings">Ajustes</string>
+    <string name="relative_mouse_movement">Movimiento relativo del ratón</string>
+    <string name="show_touchscreen_controls">Mostrar controles en pantalla</string>
+    <string name="new_task">Tarea nueva</string>
+    <string name="end_process">Terminar proceso</string>
+    <string name="bring_to_front">Traer al frente</string>
+    <string name="name">Nombre</string>
+    <string name="copy">Copiar</string>
+    <string name="edit">Editar</string>
+    <string name="remove">Quitar</string>
+    <string name="brightness">Brillo</string>
+    <string name="contrast">Contraste</string>
+    <string name="gamma">Gamma</string>
+    <string name="reset">Restablecer</string>
+    <string name="none">Ninguno</string>
+    <string name="memory">Memoria</string>
+    <string name="battery">Batería</string>
+    <string name="full">Completo</string>
+</resources>
