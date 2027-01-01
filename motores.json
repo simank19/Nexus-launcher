@@ -1,0 +1,174 @@
+{
+ "arm64-v8a": {
+  "81": {
+   "sha256": "eaecc78454b6fd3f0eb1aba67c2d1fef197ec52ea41eb42b226fdae0b3febc87",
+   "tam": 147263
+  },
+  "amiarcadia": {
+   "sha256": "978d8c6faab5d38f45c6408047b4a553cf30681689a351822c0edddfeb775633",
+   "tam": 256507
+  },
+  "applewin": {
+   "sha256": "22521e14dcef0717f2da77618d9c5037dc76b2db33c152b120af3bc06d9f87af",
+   "tam": 1355642
+  },
+  "arduous": {
+   "sha256": "4025baaf4eae868290e7bb1bd235ecd377dd2698bd71b8a37ffe2a9f9dad9da8",
+   "tam": 324684
+  },
+  "atari800": {
+   "sha256": "b62b650457d7c722ecb95b280becf89912775175d033eb1b32918d7938db3d30",
+   "tam": 305356
+  },
+  "dosbox_pure": {
+   "sha256": "727ebf84ba7091b7413749f5165d52a25c65c600e16ce3db228c1b1c2cacf16f",
+   "tam": 1564534
+  },
+  "easyrpg": {
+   "sha256": "bfaebc297574508e511b9a61fadf77ee031bbe0be4761b4f9eadc6857f381262",
+   "tam": 11498267
+  },
+  "fbneo": {
+   "sha256": "5b6dcf70b893144702e01728590338e3b009b4c18f3331b802687c222221c881",
+   "tam": 18858169
+  },
+  "fmsx": {
+   "sha256": "9e9488c89bdccbb4cd5147038c42c58c20279a6282a64b1543847d4a9513af05",
+   "tam": 112576
+  },
+  "freechaf": {
+   "sha256": "fe31ee4bb3ac100a2a1f94d1bb2a19512f08f76249bfc01df14327f067e4b533",
+   "tam": 25622
+  },
+  "freeintv": {
+   "sha256": "426deb1a3fcc55ccc2bdadff7336d0218a0789353056d425be13a69bb0a43523",
+   "tam": 499321
+  },
+  "gametank": {
+   "sha256": "4a4649fe7a3e7ca946df1deff809d9602bf00dcf4bd2e51173840393cdabab27",
+   "tam": 97648
+  },
+  "gearcoleco": {
+   "sha256": "f8843bf3b95e7673c670d8c112fd7e3f568d121f47061b037b32c0693e7b69cc",
+   "tam": 312855
+  },
+  "gw": {
+   "sha256": "afac1fcd9ad3a80e935e67fafc2074e5bf60079705d9fe63cd23c87374304f42",
+   "tam": 147703
+  },
+  "hatari": {
+   "sha256": "3d772aa249f7b5b5c992fb85ec2e34fa1cb2c66dd4625a5aa3ba08f1126af429",
+   "tam": 4828691
+  },
+  "lowresnx": {
+   "sha256": "e91e09443e7b9633e94bfa19c28da6e2d40c71a0828a2305d422faae0180ee9a",
+   "tam": 53839
+  },
+  "mednafen_pcfx": {
+   "sha256": "7c1412a22fd7a1a2cece3f486c98232a4b61a3f49b52362242cabebf21f29a00",
+   "tam": 402199
+  },
+  "mednafen_supergrafx": {
+   "sha256": "6c19978c038e7759aae0595675dac59ec9cc54061095fa52e8f3934b213210df",
+   "tam": 409590
+  },
+  "minivmac": {
+   "sha256": "37ae97318b5c0de8520bb9d04286e8ae40b08ba7249966fd5aabdfc330c503bc",
+   "tam": 150413
+  },
+  "neocd": {
+   "sha256": "8ccde9635124a5936a87b89cdd1ac3a0e4aea4e8ba8b5539c25131c9c8699202",
+   "tam": 534968
+  },
+  "np2kai": {
+   "sha256": "37203c441dd5ba103804be92eee05f85d5a00d7edbfd2276ea1a180105ee23bd",
+   "tam": 708964
+  },
+  "o2em": {
+   "sha256": "1eda599a2cccc9bb49c634168c94c88f70de3bf614003cc66bbc6176d42efee8",
+   "tam": 125548
+  },
+  "opera": {
+   "sha256": "a3ad4a969db4bd5a9d8ad8fd8227747c48096dd5e38e3159710a498bb5e3a299",
+   "tam": 212863
+  },
+  "pokemini": {
+   "sha256": "1156f3d1c73bade32616eeccf139cbf5a08810b3e08cbd4e9e3b63d7bc4ce766",
+   "tam": 84521
+  },
+  "potator": {
+   "sha256": "ed662a7e31abc91394b342dbe196a6d9819121754f2ef21ef2f87c005588e436",
+   "tam": 17715
+  },
+  "prboom": {
+   "sha256": "c688f89b52cd384902aa7c12c4a7fcdc672fbe83a4bc1f7965fafa046076180f",
+   "tam": 1302293
+  },
+  "px68k": {
+   "sha256": "6650a196e679747bfbbf813261663dd67e46cae956c179fb094b8fd06a9f158b",
+   "tam": 680954
+  },
+  "quasi88": {
+   "sha256": "0dc82f1e8f93a675a80117fb59d09e96ee5ee6c4c8de055e2ffc8a73ef07e2b5",
+   "tam": 444672
+  },
+  "retro8": {
+   "sha256": "990b53b8c63a4c379dfa6df7bd21c21d3d3aa80f4a7ff3eae2c37de8a5c0f419",
+   "tam": 252088
+  },
+  "same_cdi": {
+   "sha256": "5ab1cac37afcb0fdd0203c98b313fa04fbb5ccb3e33b667aa338f5a5dc118e9a",
+   "tam": 3102989
+  },
+  "sameduck": {
+   "sha256": "452cc5a71bea6a103c5987a842ba4293a751b3be65972e32065ab5383480cae4",
+   "tam": 38140
+  },
+  "theodore": {
+   "sha256": "148dfdd55524bcf4d3ce01a92c6057f4cda79aa1dae936c6ec61feba9166a09e",
+   "tam": 860842
+  },
+  "vecx": {
+   "sha256": "efd2e21732f6d72c15ac8538bf76f4e0311f484c3bab8d5870f763f8b5004174",
+   "tam": 57851
+  },
+  "vemulator": {
+   "sha256": "db3e594ef8f4590d40642f27cae44de8dde94b5903a218f027cace99a7f9e98f",
+   "tam": 88941
+  },
+  "vice_x128": {
+   "sha256": "c53e6b774651744d24dab6015289c139af63c8c6c5ca6d037bd432a993d1b4b8",
+   "tam": 1404758
+  },
+  "vice_xpet": {
+   "sha256": "745fc4bf4868b053ef62a1336ccdd7ef5280163d40ab7474f12117c7d93a8352",
+   "tam": 1003374
+  },
+  "vice_xplus4": {
+   "sha256": "ecca4abf3f839de1a8d49fe0393a88e03bedf83bee719d3b574797946d64e40f",
+   "tam": 1073362
+  },
+  "vice_xvic": {
+   "sha256": "4ad285c0b63b16cbbe9989cbee88ff0591dfe2d1ddee9f4d07f8c54eb5a2f5e1",
+   "tam": 1061618
+  },
+  "vircon32": {
+   "sha256": "22fff7ac4e9bc24c0ef01da7fc239538971544f23bbefc19f787c6dd0dbc58ae",
+   "tam": 769947
+  },
+  "wasm4": {
+   "sha256": "21a7a83515845ca25a74461ae7d2474af1ef2790c5fd147cb3eb0eb3ddc05c5c",
+   "tam": 57680
+  },
+  "x1": {
+   "sha256": "0a67525690006df14ed4c7abd8bfcb50f602a1f8184d4406f2eda8725b807acc",
+   "tam": 163164
+  }
+ },
+ "x86_64": {
+  "pokemini": {
+   "sha256": "215aee5eb50ef9f9ff4cbdb4c1373237e4cf10ba76f8fbc63284f53a2a640a03",
+   "tam": 85975
+  }
+ }
+}
