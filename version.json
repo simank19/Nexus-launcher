@@ -1,6 +1,6 @@
 {
-  "numero": 44,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.44.apk",
-  "sha256": "ce6affe1add50803ccddca81e5c6965cb10a3b205c8b1e935fd82cfc9c3dfac5",
-  "notas": "Juegos de Windows dentro de Nexus (versión de prueba): prepárelo una vez en la sección Windows, baja unos 150 MB y ocupa cerca de 800. Ocho temas de color en Ajustes > Personal. El motor de Arcade ahora se baja solo la primera vez."
+  "numero": 45,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.45.apk",
+  "sha256": "915efd54f3d5f4142a065c2e94ff7b29bbe7891f3467b8c7f60b01be456aa37d",
+  "notas": "Corregido: Nexus ya no se bloquea al abrir un juego de PC. Los juegos de PC que descargue conservan sus carpetas, se abren desde .zip, .rar, .7z o .iso y no necesitan GameHub."
 }
