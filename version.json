@@ -1,6 +1,6 @@
 {
-  "numero": 46,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.46.apk",
-  "sha256": "d440324632b475dbd1e01de341aacc7564ac9f4a5a0e713364bbf65783eca40a",
-  "notas": "Abre los DVD de juegos de PC (.iso) y muestra el avance al prepararlos. Botón para borrar cualquier juego, y los que borre por fuera desaparecen solos. Nuevo engranaje en Ajustes."
+  "numero": 48,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.48.apk",
+  "sha256": "c0bbe8a5a6eac5e26ffe60ce6bd8cc12f30b0e626740502a8591ca2ce4009ced",
+  "notas": "Corregido: los juegos e instaladores de PC ya no se cierran al abrir. Si alguno falla, Nexus le muestra el motivo."
 }
