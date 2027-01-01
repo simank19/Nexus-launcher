@@ -1,6 +1,6 @@
 {
-  "numero": 45,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.45.apk",
-  "sha256": "915efd54f3d5f4142a065c2e94ff7b29bbe7891f3467b8c7f60b01be456aa37d",
-  "notas": "Corregido: Nexus ya no se bloquea al abrir un juego de PC. Los juegos de PC que descargue conservan sus carpetas, se abren desde .zip, .rar, .7z o .iso y no necesitan GameHub."
+  "numero": 46,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.46.apk",
+  "sha256": "d440324632b475dbd1e01de341aacc7564ac9f4a5a0e713364bbf65783eca40a",
+  "notas": "Abre los DVD de juegos de PC (.iso) y muestra el avance al prepararlos. Botón para borrar cualquier juego, y los que borre por fuera desaparecen solos. Nuevo engranaje en Ajustes."
 }

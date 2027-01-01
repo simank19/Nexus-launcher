@@ -4,7 +4,7 @@
 
 Lanzador de emulación para Android. Aquí se publican las versiones; la app revisa `version.json` y avisa cuando hay una nueva.
 
-**[Descargar la última versión](https://github.com/simank19/Nexus-launcher/raw/apk/Nexus-0.1.45.apk)** (Android 10 o superior, 64 bits)
+**[Descargar la última versión](https://github.com/simank19/Nexus-launcher/raw/apk/Nexus-0.1.46.apk)** (Android 10 o superior, 64 bits)
 
 No incluye juegos ni archivos BIOS.
 
