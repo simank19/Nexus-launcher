@@ -1,6 +1,6 @@
 {
-  "numero": 49,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.49.apk",
-  "sha256": "4e64da91ded814fd4f34b250066ce4fefcab3d1105bcf8869ef6e3e4eb4494d8",
-  "notas": "Corregido: los juegos e instaladores de PC ya abren en Android 14 o más nuevo, que antes los bloqueaba."
+  "numero": 50,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.50.apk",
+  "sha256": "a5d040861c701bf21b3708bc2145e9a49779cfadc8f1974f52e165f80ef306a5",
+  "notas": "Los instaladores de PC ya tienen los servicios de Windows que necesitan. Al terminar un juego o una instalación se vuelve solo a Nexus."
 }
