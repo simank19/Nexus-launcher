@@ -429,7 +429,42 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
         return preferences;
     }
 
+    private volatile boolean saliendo = false;
+    private static final java.util.Set<String> DEL_SISTEMA = new java.util.HashSet<>(java.util.Arrays.asList("start.exe", "services.exe", "winedevice.exe", "plugplay.exe", "svchost.exe", "explorer.exe", "winhandler.exe", "rpcss.exe", "conhost.exe", "tabtip.exe", "wineboot.exe", "winemenubuilder.exe", "spoolsv.exe", "schtasks.exe"));
+
+    /** Nexus: cuántos programas del usuario siguen abiertos, sin contar los del propio Windows. */
+    private static int programasAbiertos() {
+        int n = 0;
+        String[] l = new File("/proc").list();
+        if (l != null) for (String p : l) {
+            if (!Character.isDigit(p.charAt(0))) continue;
+            try (java.io.FileInputStream e = new java.io.FileInputStream("/proc/"+p+"/cmdline")) {
+                byte[] b = new byte[1024]; int c = e.read(b); if (c <= 0) continue;
+                String[] a = new String(b, 0, c).split("\0");
+                if (a.length < 3 || !a[0].endsWith("libcargador.so") || !a[1].equals("--argv0")) continue;
+                String nombre = a[2].substring(Math.max(a[2].lastIndexOf('\\'), a[2].lastIndexOf('/')) + 1).toLowerCase(java.util.Locale.ROOT);
+                if (nombre.contains(".") && !DEL_SISTEMA.contains(nombre)) n++;
+            }
+            catch (Exception e) {}
+        }
+        return n;
+    }
+
+    /** Nexus: cuando se cierra el juego o el instalador se vuelve a la app, en lugar de quedar en una pantalla negra. */
+    private void vigilarCierre() {
+        Thread t = new Thread(() -> {
+            boolean abrio = false; int vacias = 0;
+            while (!saliendo) {
+                try { Thread.sleep(3000); } catch (InterruptedException e) { return; }
+                if (programasAbiertos() > 0) { abrio = true; vacias = 0; }
+                else if (abrio && ++vacias >= 5) { runOnUiThread(() -> { if (!saliendo) exit(); }); return; }
+            }
+        });
+        t.setDaemon(true); t.start();
+    }
+
     private void exit() {
+        saliendo = true;
         winHandler.stop();
         if (environment != null) environment.stopEnvironmentComponents();
 
@@ -570,6 +605,7 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
             overrideEnvVars = null;
         }
         environment.startEnvironmentComponents();
+        if (getIntent().hasExtra("exec_path")) vigilarCierre();
 
         winHandler.start();
         envVars.clear();
