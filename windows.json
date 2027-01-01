@@ -1,0 +1,127 @@
+{
+ "container_pattern.tzst": {
+  "sha256": "81a8c383a24a4a667479235243c523ec9000450a451c64301ab99cbc445ef6b8",
+  "tam": 8087749,
+  "abierto": 55885924
+ },
+ "pulseaudio.tzst": {
+  "sha256": "a31d331e1f1ec514d8287b830c1668c1d65a9b34c21010bd918eca43d2f4947f",
+  "tam": 45548,
+  "abierto": 178168
+ },
+ "rootfs.tzst": {
+  "sha256": "6055721733f99ac715ffddc6b1a4e9126553e3d5f4ba51f8fc4090672a0414d2",
+  "tam": 77124366,
+  "abierto": 412624766
+ },
+ "rootfs_patches.tzst": {
+  "sha256": "d45872d1d58c64e5ce1a7d4a1d14e9b96d57d0deebfc02d5bb9afea2b65bb353",
+  "tam": 4135972,
+  "abierto": 10003003
+ },
+ "graphics_driver/gladio-1.2.tzst": {
+  "sha256": "fc9a3413b53fd7e32a4a25786cea49f87af5169af3831beff9a86a6956d2f932",
+  "tam": 106575,
+  "abierto": 531040
+ },
+ "graphics_driver/virgl-23.1.9.tzst": {
+  "sha256": "c23a7e777d41c4b56a5b4576ac9c50d04d89f81afc34191f6eadeb2e84e4bd17",
+  "tam": 3438733,
+  "abierto": 14379544
+ },
+ "graphics_driver/vortek-3.0.tzst": {
+  "sha256": "ed2758b05513acaf50b65e9afdb2c35c0ec60bd5e87800b1238070e52ec568de",
+  "tam": 120770,
+  "abierto": 423773
+ },
+ "graphics_driver/zink-22.2.5.tzst": {
+  "sha256": "b9fc365f894a4b837cfd97861972e95c680b5e744691b508f49b9a06d9e3153c",
+  "tam": 3874501,
+  "abierto": 14772200
+ },
+ "box64/box64-0.4.4.tzst": {
+  "sha256": "035705d7b85daf819e953ae5cf97af39f0b4e3d1a36fdbb12ec9eff92f8edbe4",
+  "tam": 4464578,
+  "abierto": 30725672
+ },
+ "dxwrapper/d7vk-2.5.tzst": {
+  "sha256": "5f8ae57bed1c8d7f14077a021c985e95334e1bd3c6b3dac95c682c9a65d9f82c",
+  "tam": 2983958,
+  "abierto": 9048064
+ },
+ "dxwrapper/d8vk-1.0.tzst": {
+  "sha256": "da30a104f83f619214a3bc67c971434837e1a11ca30703d0f79041a93f2be246",
+  "tam": 1851455,
+  "abierto": 6270990
+ },
+ "dxwrapper/dxvk-1.10.3.tzst": {
+  "sha256": "18ed7c263e0d52c4bbd0e7345b4f22908c10966f37d7d6d80c639ec45123075a",
+  "tam": 3554248,
+  "abierto": 24232104
+ },
+ "dxwrapper/dxvk-2.4.1.tzst": {
+  "sha256": "897cc48500241006c15c62f200e9a6e1ea8a674bd285da25df6f68fdcdbfe42e",
+  "tam": 4322727,
+  "abierto": 25727116
+ },
+ "dxwrapper/vkd3d-2.14.1.tzst": {
+  "sha256": "354b43b84df136683c7ad9cb80e125b4a357de7459fab9ac8b56d5fe4a617687",
+  "tam": 2359119,
+  "abierto": 7409720
+ },
+ "dxwrapper/cnc-ddraw-7.1/ddraw.tzst": {
+  "sha256": "2047dd5818cb75e644a5d724ed66250acad8d8cc983c8e48a8b6398606f1a9e9",
+  "tam": 174110,
+  "abierto": 411648
+ },
+ "wincomponents/direct3d.tzst": {
+  "sha256": "149d55436e050bfa3fe8caf650cb97ddb2bc9fa99cd96869bd2bc4977b708fb5",
+  "tam": 31207067,
+  "abierto": 228113840
+ },
+ "wincomponents/directmusic.tzst": {
+  "sha256": "eb906732d14766641edfae0b2d722c36f4632de7fa321a5844037115b513b77e",
+  "tam": 337109,
+  "abierto": 746496
+ },
+ "wincomponents/directplay.tzst": {
+  "sha256": "70eb81449230af66286f5b4d5922dca13057600c35d4cdfe91930e966c2386d9",
+  "tam": 429728,
+  "abierto": 1257472
+ },
+ "wincomponents/directshow.tzst": {
+  "sha256": "aa682b7ee6e5903e4571bfe5a8dc9b05d0a9f05cd860cfdc810f2ddd3745e9b4",
+  "tam": 2209278,
+  "abierto": 5908480
+ },
+ "wincomponents/directsound.tzst": {
+  "sha256": "72f0e880eef1387a55602ac02b07ef26778d23c2f70d931bd2d13e92f8dc99d4",
+  "tam": 434853,
+  "abierto": 994304
+ },
+ "wincomponents/vcrun2005.tzst": {
+  "sha256": "6ae9f3c22fecbc5dc2cee99354ff52587523663275f02bdfbf4ed36b91d2d90a",
+  "tam": 1190943,
+  "abierto": 4422448
+ },
+ "wincomponents/vcrun2010.tzst": {
+  "sha256": "9def7b4b5c31c839d155f05e372e0e9ce4968b57f815c1abf93b7735e7d0ceb7",
+  "tam": 1038731,
+  "abierto": 3037296
+ },
+ "wincomponents/wmdecoder.tzst": {
+  "sha256": "a2ca365cc43265680ee71a7b13a4626ed02368feec135571fb841c7b4abf62d1",
+  "tam": 1717472,
+  "abierto": 4974080
+ },
+ "wincomponents/xaudio.tzst": {
+  "sha256": "128ab3f25a74ff371d381cc0e028e8e2101f72e434ff46b85f629921ee0e2683",
+  "tam": 2681573,
+  "abierto": 21957888
+ },
+ "soundfont/SONiVOX-EAS-GM-Wavetable.sf2": {
+  "sha256": "4978cf37e7164206f2d22dc4fdf4020ffe040787210bf781e31bdc79961f59ef",
+  "tam": 1351896,
+  "abierto": 0
+ }
+}
