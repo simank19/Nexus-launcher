@@ -1,6 +1,6 @@
 {
-  "numero": 50,
-  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.50.apk",
-  "sha256": "a5d040861c701bf21b3708bc2145e9a49779cfadc8f1974f52e165f80ef306a5",
-  "notas": "Los instaladores de PC ya tienen los servicios de Windows que necesitan. Al terminar un juego o una instalación se vuelve solo a Nexus."
+  "numero": 51,
+  "url": "https://raw.githubusercontent.com/simank19/nexus-launcher/apk/Nexus-0.1.51.apk",
+  "sha256": "145ad2ab5cb0cfbd19e253f0083173d294efd9c962a91d7d3c5759ed5ced10ea",
+  "notas": "Revisión general: partidas guardadas más seguras, no se pierde lo descargado si el servidor pone un límite, los juegos de una tarjeta conservan su ficha, y puede volver a un juego de Windows que dejó abierto."
 }
